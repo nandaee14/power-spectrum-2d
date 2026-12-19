@@ -1,4 +1,5 @@
 # Power spectrum of a 2D Gaussian random field
+This is a learning example. I wrote it with the help of AI tool combined with my own understanding of training, testing models and ran it to study how power spectrum tests work.
 
 A small learning project on the statistics used to check generated mock data in cosmology.
 
